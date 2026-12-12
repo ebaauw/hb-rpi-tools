@@ -28,7 +28,7 @@
     "node": "^26||^24||^22"
   },
   "dependencies": {
-    "hb-lib-tools": "~4.0.0-7"
+    "hb-lib-tools": "~4.0.3"
   },
   "scripts": {
     "prepare": "standard && rm -rf out && jsdoc -c jsdoc.json",
